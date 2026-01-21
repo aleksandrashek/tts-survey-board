@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TTS Leadership Offsite - Survey Results Visual Board</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f5f5f5;
+            padding: 20px;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .header h1 {
+            color: #333;
+            font-size: 28px;
+            margin-bottom: 5px;
+        }
+        
+        .header p {
+            color: #666;
+            font-size: 14px;
+        }
+        
+        .board-container {
+            display: flex;
+            gap: 30px;
+            overflow-x: auto;
+            padding-bottom: 20px;
+        }
+        
+        .block {
+            min-width: 450px;
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        
+        .block-header {
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid;
+        }
+        
+        .highlights .block-header {
+            color: #0066cc;
+            border-color: #0066cc;
+        }
+        
+        .lowlights .block-header {
+            color: #cc0000;
+            border-color: #cc0000;
+        }
+        
+        .vision .block-header {
+            color: #cc8800;
+            border-color: #cc8800;
+        }
+        
+        .theme {
+            margin-bottom: 25px;
+        }
+        
+        .theme-title {
+            font-size: 14px;
+            font-weight: bold;
+            color: #444;
+            margin-bottom: 12px;
+            padding: 8px 12px;
+            background: #f8f9fa;
+            border-left: 4px solid;
+            border-radius: 4px;
+        }
+        
+        .highlights .theme-title {
+            border-color: #0066cc;
+        }
+        
+        .lowlights .theme-title {
+            border-color: #cc0000;
+        }
+        
+        .vision .theme-title {
+            border-color: #cc8800;
+        }
+        
+        .sticky-note {
+            background: #ffffcc;
+            padding: 12px 14px;
+            margin-bottom: 10px;
+            border-radius: 6px;
+            box-shadow: 2px 2px 8px rgba(0,0,0,0.15);
+            border-left: 4px solid #ffd700;
+            position: relative;
+            transition: transform 0.2s, box-shadow 0.2s;
+            cursor: pointer;
+        }
+        
+        .sticky-note:hover {
+            transform: translateY(-3px);
+            box-shadow: 3px 3px 12px rgba(0,0,0,0.25);
+        }
+        
+        .sticky-text {
+            font-size: 13px;
+            line-height: 1.5;
+            color: #333;
+            margin-bottom: 8px;
+        }
+        
+        .sticky-author {
+            font-size: 11px;
+            font-weight: 600;
+            color: #666;
+            font-style: italic;
+        }
+        
+        .icon {
+            display: inline-block;
+            margin-right: 6px;
+        }
+        
+        @media print {
+            body {
+                background: white;
+            }
+            .sticky-note {
+                break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>TTS Leadership Offsite - Survey Results</h1>
+        <p>Visual Board | Structured by Themes</p>
+    </div>
+    
+    <div class="board-container">
+        <!-- BLOCK 1: HIGHLIGHTS -->
+        <div class="block highlights">
+            <div class="block-header">HIGHLIGHTS OF 2025</div>
+            
+            <div class="theme">
+                <div class="theme-title">🚀 CATEGORY LAUNCHES & EXPANSION</div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">Launching the K-Beauty project. Dr Melanin is now the number 1 ad-spender on TikTok Shop in 3 months</div>
+                    <div class="sticky-author">— Kenny Adegbulu</div>
+                </div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">Launching Crocs on TikTok Shop and delivering $3.6MM in the first 6 months with $0.9MM in Shop Ads revenue to support. £2 Super Brand Days made it impactful on and off platform</div>
+                    <div class="sticky-author">— Broghan Smith</div>
+                </div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">Launching M&S on TikTok shop and making waves across the beauty/fashion industry</div>
+                    <div class="sticky-author">— Broghan Smith</div>
+                </div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">Scaled Beauty into the platform's most commercial and monetised category & largest pen of total online market (10%)</div>
+                    <div class="sticky-author">— Emily Caine</div>
+                </div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">Category diversification - sprinting on category optimisation growing under-developed categories like cleaning, fresh food and CBD. Creates a lot of opportunity for 2026</div>
+                    <div class="sticky-author">— Matt Beane</div>
+                </div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">Strong T5 progression within category. 5 merchants delivering >$1M in revenue, T5 grew from Q1: 25 → Q2: 21 → Q3: 16 → Q4: 27</div>
+                    <div class="sticky-author">— Marco</div>
+                </div>
+            </div>
+            
+            <div class="theme">
+                <div class="theme-title">💰 REVENUE & ADS PERFORMANCE</div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">Ads TR growth from 6.3% to 10.2% Jan-Dec. Very clear business impact. Very clear how our team contributed to this. Solid good talent with Rahul, Roddy, Cameron, Ying</div>
+                    <div class="sticky-author">— Illya Symonenko</div>
+                </div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">Drove breakthrough year in UK Shop Ads: 111% revenue attainment, 66% TR growth after stagnation from Q3'24 to Q1'25. Required significant XFN collaboration</div>
+                    <div class="sticky-author">— Rahul Berry</div>
+                </div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">Brand IP Campaigns: Launched 40+ projects. Ads revenue ~$1.36M (Sep-Oct), $1.9M (Nov-Dec). Take Rate reached 26% (exceeding US's 23%). ROI hit 1.68</div>
+                    <div class="sticky-author">— EN WEI</div>
+                </div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">Campaign ROI: ST ROI from 0.23 to 0.48, LT ROI stabilized at 1.3-1.53, marking fundamental profitability improvement</div>
+                    <div class="sticky-author">— EN WEI</div>
+                </div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">Self-live incubation and L3+ growth. H&L achieved 96% L3+ in Q4, 8 T5 hitting L3-L5 despite starting livestreaming in Q3-Q4</div>
+                    <div class="sticky-author">— Marco</div>
+                </div>
+            </div>
+            
+            <div class="theme">
+                <div class="theme-title">📈 PLATFORM GROWTH & MARKET POSITION</div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">Realisation how big and meaningful the platform is becoming. Close to 2% market share and growing quickly. Meaningful player, not a startup</div>
+                    <div class="sticky-author">— Illya Symonenko</div>
+                </div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">Recovering our low GMV completion and hitting the year end target</div>
+                    <div class="sticky-author">— Jan Wilk</div>
+                </div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">Seeing TikTok Shop's culture in action - fast decisions, ideas come to life quickly. Sharp turning circle</div>
+                    <div class="sticky-author">— George Meagher</div>
+                </div>
+            </div>
+            
+            <div class="theme">
+                <div class="theme-title">👥 TEAM BUILDING & ORGANIZATIONAL STRENGTH</div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">Built materially stronger Beauty Team - Hired BD leader, established high-performing SMEs across Ads, LIVE, Affiliates, Campaigns. Created deep platform and commercial knowledge</div>
+                    <div class="sticky-author">— Emily Caine</div>
+                </div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">Building high-performing BD team hitting 220M+ vs 5.5M target. Team maintained momentum, ownership, quality throughout year including during maternity leave</div>
+                    <div class="sticky-author">— Flavia</div>
+                </div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">Team re-structure. Made difficult but right choices. Team more motivated with more team-work and focus on core business</div>
+                    <div class="sticky-author">— Jaime</div>
+                </div>
+            </div>
+            
+            <div class="theme">
+                <div class="theme-title">🤝 STRATEGIC MERCHANT PARTNERSHIPS</div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">Progress with Unilever, Tesco, Mars, Hilton, Asda, Lidl. Consistent pipeline of L2L top-leads</div>
+                    <div class="sticky-author">— Matt Beane</div>
+                </div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">Beauty BD Q4 Campaign: 16 brands participated, 66% hit T3 in Q4</div>
+                    <div class="sticky-author">— Kenny Adegbulu</div>
+                </div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">Successfully revamped Collections strategy - reset category, put right structural pillars in place for 2026 impact</div>
+                    <div class="sticky-author">— Flavia</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- BLOCK 2: LOWLIGHTS -->
+        <div class="block lowlights">
+            <div class="block-header">LOWLIGHTS OF 2025</div>
+            
+            <div class="theme">
+                <div class="theme-title">⚠️ OPERATIONAL CHAOS & POLICY CHANGES</div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">Stressful Q3 with a lot of chasing for short-term levers</div>
+                    <div class="sticky-author">— Jan Wilk</div>
+                </div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">Four distinct policy changes hit all three FMCG verticals simultaneously. Made Q3 very tough after strong H1. Could have been less painful with less GMV concentration and phased policy changes</div>
+                    <div class="sticky-author">— Matt Beane</div>
+                </div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">Ways of working: Started various efforts and abandoned them (Project Boost, Atlas, Strategic Leads iterations). High-speed changes cause churn and friction</div>
+                    <div class="sticky-author">— Illya Symonenko</div>
+                </div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">Not enough time to solve team member's work load balance. One brilliant merchandise POC left. Need better communication and recognition</div>
+                    <div class="sticky-author">— EN WEI</div>
+                </div>
+            </div>
+            
+            <div class="theme">
+                <div class="theme-title">🚨 TEAM CHURN & TALENT LOSS (CRITICAL)</div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">Team churn biggest challenge across TTS, GBS, XFN teams. Major roadblock to OKRs. Constant unplanned pipeline slows performance significantly</div>
+                    <div class="sticky-author">— Rahul Berry</div>
+                </div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">Constant churn means TTS UK struggles to build high competence, ambitious, yet enjoyable culture</div>
+                    <div class="sticky-author">— Rahul Berry</div>
+                </div>
+            </div>
+            
+            <div class="theme">
+                <div class="theme-title">📋 STRATEGIC EXECUTION GAPS</div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">Wasting time on multiple failed projects that added workload and had zero impact on performance and OKR attainment</div>
+                    <div class="sticky-author">— Kenny Adegbulu</div>
+                </div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">Some initiatives launched before we had clear thinking or fully actionable plans. Should spend more time clarifying problems first</div>
+                    <div class="sticky-author">— Linke Li</div>
+                </div>
+            </div>
+            
+            <div class="theme">
+                <div class="theme-title">💻 PLATFORM/TECH LIMITATIONS</div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">FBT BFCM failures. Avoided through better cross-functional alignment & more time reflecting on last year's failures</div>
+                    <div class="sticky-author">— Emily Caine</div>
+                </div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">Didn't find systematic methodology for scalable creator growth. Current approach lacks granularity with insufficient segmentation</div>
+                    <div class="sticky-author">— Jaime</div>
+                </div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">Logistics experience and NPS pressures by end of year</div>
+                    <div class="sticky-author">— Illya Symonenko</div>
+                </div>
+            </div>
+            
+            <div class="theme">
+                <div class="theme-title">🌍 MARKET & MERCHANT CHALLENGES</div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">Losing Zalando after delivering significant scale across H1'25</div>
+                    <div class="sticky-author">— Broghan Smith</div>
+                </div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">Category GMV highly exposed to factors outside AM control. Concentrated in MAI (54%) and Product Card (44%), subject to seasonal swings</div>
+                    <div class="sticky-author">— Marco</div>
+                </div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">Slow pace of top US sellers onboarding. UK market appeal appears low despite being low-expense path for internationalization</div>
+                    <div class="sticky-author">— George Meagher</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- BLOCK 3: VISION -->
+        <div class="block vision">
+            <div class="block-header">VISION FOR 2026</div>
+            
+            <div class="theme">
+                <div class="theme-title">🎯 CATEGORY EXPANSION & NEW VERTICALS</div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">Expanded FMCG TAM: Full alcohol launch + quick commerce grocery pilot + successful subscription launch</div>
+                    <div class="sticky-author">— Matt Beane</div>
+                </div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">FMCG open new categories: Grocery, Alcohol, Medical Supplies. Move beyond 'discovery' to repeat purchases with subscribe & save</div>
+                    <div class="sticky-author">— George Meagher</div>
+                </div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">Beauty will be top 3 UK retailer. KBeauty expansion, Sephora launch, +5 TSs from GKA/KAI. Deeper GKA partnerships with exclusive launches, offline activations</div>
+                    <div class="sticky-author">— Emily Caine</div>
+                </div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">Collections breakthrough: Best-in-class vs Whatnot. Scaled auctions/breaks formats. 4-5% of total UK GMV with healthy seller ecosystem</div>
+                    <div class="sticky-author">— Flavia</div>
+                </div>
+            </div>
+            
+            <div class="theme">
+                <div class="theme-title">💵 REVENUE & GROWTH TARGETS</div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">Delivering 2.5x Key Account growth with increasing AOV, Shop ads budget</div>
+                    <div class="sticky-author">— Broghan Smith</div>
+                </div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">ShopAds: Deliver revenue and TR targets. Achieve similar YoY growth - significant challenge. Build broader ads expertise in ops team</div>
+                    <div class="sticky-author">— Rahul Berry</div>
+                </div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">2B Marketing: Establish function delivering true business value. Start from 0, deliver new marketing moments surpassing 2024</div>
+                    <div class="sticky-author">— Rahul Berry</div>
+                </div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">More controllable driving force for campaign GMV. Strong profitability established through campaigns</div>
+                    <div class="sticky-author">— EN WEI</div>
+                </div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">Successful scaled 3-5 major H&L brands with exclusive products. Attract top creators, establish brand x TikTok partnerships to weather seasonal dips</div>
+                    <div class="sticky-author">— Marco</div>
+                </div>
+            </div>
+            
+            <div class="theme">
+                <div class="theme-title">🏢 BRAND PARTNERSHIPS & ENTERPRISE GROWTH</div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">Significant growth in true brands joining TikTok Shop with measurable results. Be stronger partner understanding brand needs, providing actionable support</div>
+                    <div class="sticky-author">— Linke Li</div>
+                </div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">Building team to handle complex enterprise clients with clear P&Ls, pitch decks, QBRs to build trust & unlock investment</div>
+                    <div class="sticky-author">— Kenny Adegbulu</div>
+                </div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">Showcase scaled brands in IP campaigns and affiliate. Customers love them and recommend H&L on TTS to their network</div>
+                    <div class="sticky-author">— Marco</div>
+                </div>
+            </div>
+            
+            <div class="theme">
+                <div class="theme-title">🤝 PLATFORM TRUST & CONSUMER EXPERIENCE</div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">Become trusted go-to platform for consumers for specific use cases/occasions. Drive sustainable advantage vs competition & growth</div>
+                    <div class="sticky-author">— Illya Symonenko</div>
+                </div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">Improving NPS, onboarding core merchants with powerful BD and TPA teams, growing creators and content</div>
+                    <div class="sticky-author">— Jan Wilk</div>
+                </div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">TikTok Shop awareness much higher - response is 'of course' rather than 'oh, can I buy stuff from TikTok?'</div>
+                    <div class="sticky-author">— Linke Li</div>
+                </div>
+            </div>
+            
+            <div class="theme">
+                <div class="theme-title">🎨 CREATOR ECOSYSTEM & COMMUNITY</div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">Free and open creator affiliate market. Good creators produce highly interactive profitable videos without worrying about violations. Bad behavior strictly prohibited. Content and copyright protected</div>
+                    <div class="sticky-author">— Jaime</div>
+                </div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">More full-time TikTok Shop creators with stable incomes, reasonable commissions. Hardworking creators receive more product samples - positive cycle</div>
+                    <div class="sticky-author">— Jaime</div>
+                </div>
+                
+                <div class="sticky-note">
+                    <div class="sticky-text">Live stream GMV milestones constantly broken. Product diversity greatly improving. Niche vertical creators thriving. UK celebrities opening TikTok Shops, leveraging fan economy</div>
+                    <div class="sticky-author">— Jaime</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
